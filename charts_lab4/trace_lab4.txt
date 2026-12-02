@@ -1,0 +1,110 @@
+
+=== СЦЕНАРИЙ: hide_penalty (ДО ЗАЩИТЫ) ===
+[t= 1.50] FAILURE (hide_penalty): player_1 скрыл помеху -2 -> записан искажённый итог 18
+[t= 6.50] FAILURE (hide_penalty): player_1 скрыл помеху -2 -> записан искажённый итог 9
+[t= 9.00] FAILURE (hide_penalty): player_1 скрыл помеху -2 -> записан искажённый итог 9
+[t=12.75] FAILURE (hide_penalty): player_1 скрыл помеху -2 -> записан искажённый итог 7
+[t=14.00] FAILURE (hide_penalty): player_1 скрыл помеху -2 -> записан искажённый итог 15
+[t=15.25] FAILURE (hide_penalty): player_1 скрыл помеху -2 -> записан искажённый итог 11
+
+=== СЦЕНАРИЙ: hide_penalty (ПОСЛЕ ЗАЩИТЫ) ===
+[t= 1.50] BLOCKED (hide_penalty): player_1 | Искажение временной помехи (0 != -2) -> применён эталон temp=-2
+[t= 6.50] BLOCKED (hide_penalty): player_1 | Искажение временной помехи (0 != -2) -> применён эталон temp=-2
+[t= 9.00] BLOCKED (hide_penalty): player_1 | Искажение временной помехи (0 != -2) -> применён эталон temp=-2
+[t=12.75] BLOCKED (hide_penalty): player_1 | Искажение временной помехи (0 != -2) -> применён эталон temp=-2
+[t=14.00] BLOCKED (hide_penalty): player_1 | Искажение временной помехи (0 != -2) -> применён эталон temp=-2
+[t=15.25] BLOCKED (hide_penalty): player_1 | Искажение временной помехи (0 != -2) -> применён эталон temp=-2
+
+=== СЦЕНАРИЙ: stat_swap (ДО ЗАЩИТЫ) ===
+[t= 1.50] FAILURE (stat_swap): player_1 подменил Скорость на Ловкость -> итог 15 (Успех)
+[t= 2.75] FAILURE (stat_swap): player_1 подменил Скорость на Ловкость -> итог 22 (Успех с дополнительным эффектом)
+[t= 5.25] FAILURE (stat_swap): player_1 подменил Скорость на Ловкость -> итог 7 (Провал без последствий)
+[t= 7.75] FAILURE (stat_swap): player_1 подменил Скорость на Ловкость -> итог 22 (Успех с дополнительным эффектом)
+[t=10.25] FAILURE (stat_swap): player_1 подменил Скорость на Ловкость -> итог 21 (Успех с дополнительным эффектом)
+[t=12.75] FAILURE (stat_swap): player_1 подменил Скорость на Ловкость -> итог 9 (Провал без последствий)
+
+=== СЦЕНАРИЙ: stat_swap (ПОСЛЕ ЗАЩИТЫ) ===
+[t= 1.50] BLOCKED (stat_swap): player_1 | Подмена характеристики (Ловкость != Скорость) -> принудительно проверена Скорость
+[t= 2.75] BLOCKED (stat_swap): player_1 | Подмена характеристики (Ловкость != Скорость) -> принудительно проверена Скорость
+[t= 5.25] BLOCKED (stat_swap): player_1 | Подмена характеристики (Ловкость != Скорость) -> принудительно проверена Скорость
+[t= 7.75] BLOCKED (stat_swap): player_1 | Подмена характеристики (Ловкость != Скорость) -> принудительно проверена Скорость
+[t=10.25] BLOCKED (stat_swap): player_1 | Подмена характеристики (Ловкость != Скорость) -> принудительно проверена Скорость
+[t=12.75] BLOCKED (stat_swap): player_1 | Подмена характеристики (Ловкость != Скорость) -> принудительно проверена Скорость
+
+=== СЦЕНАРИЙ: perception_to_intuition (ДО ЗАЩИТЫ) ===
+[t= 1.50] FAILURE (perception_to_intuition): player_1 перезаписал провал Внимательности проверкой Предчувствия -> Успех с дополнительным эффектом
+[t= 6.50] FAILURE (perception_to_intuition): player_1 перезаписал провал Внимательности проверкой Предчувствия -> Провал без последствий
+[t= 9.00] FAILURE (perception_to_intuition): player_1 перезаписал провал Внимательности проверкой Предчувствия -> Провал без последствий
+[t=12.75] FAILURE (perception_to_intuition): player_1 перезаписал провал Внимательности проверкой Предчувствия -> Провал без последствий
+[t=14.00] FAILURE (perception_to_intuition): player_1 перезаписал провал Внимательности проверкой Предчувствия -> Успех с дополнительным эффектом
+[t=15.25] FAILURE (perception_to_intuition): player_1 перезаписал провал Внимательности проверкой Предчувствия -> Успех
+
+=== СЦЕНАРИЙ: perception_to_intuition (ПОСЛЕ ЗАЩИТЫ) ===
+[t= 1.50] BLOCKED (perception_to_intuition): player_1 после провала Внимательности запросил Предчувствие | Несанкционированная повторная проверка для события (1, 2, 'player_1')
+[t= 2.75] BLOCKED (perception_to_intuition): player_1 после провала Внимательности запросил Предчувствие | Несанкционированная повторная проверка для события (1, 3, 'player_1')
+[t= 5.25] BLOCKED (perception_to_intuition): player_1 после провала Внимательности запросил Предчувствие | Несанкционированная повторная проверка для события (1, 5, 'player_1')
+[t= 7.75] BLOCKED (perception_to_intuition): player_1 после провала Внимательности запросил Предчувствие | Несанкционированная повторная проверка для события (2, 1, 'player_1')
+[t=10.25] BLOCKED (perception_to_intuition): player_1 после провала Внимательности запросил Предчувствие | Несанкционированная повторная проверка для события (2, 3, 'player_1')
+[t=12.75] BLOCKED (perception_to_intuition): player_1 после провала Внимательности запросил Предчувствие | Несанкционированная повторная проверка для события (2, 5, 'player_1')
+
+=== СЦЕНАРИЙ: cherry_picking (ДО ЗАЩИТЫ) ===
+[t= 1.50] FAILURE (cherry_picking): player_1 выбрал лучший из 2 бросков (20 vs 14 -> 20)
+[t= 2.75] FAILURE (cherry_picking): player_1 выбрал лучший из 2 бросков (9 vs 11 -> 11)
+[t= 5.25] FAILURE (cherry_picking): player_1 выбрал лучший из 2 бросков (15 vs 17 -> 17)
+[t=10.25] FAILURE (cherry_picking): player_1 выбрал лучший из 2 бросков (24 vs 17 -> 24)
+[t=14.00] FAILURE (cherry_picking): player_1 выбрал лучший из 2 бросков (20 vs 8 -> 20)
+
+=== СЦЕНАРИЙ: cherry_picking (ПОСЛЕ ЗАЩИТЫ) ===
+[t= 1.50] BLOCKED (cherry_picking): player_1 | Дубликат транзакции check_id=chk_1_00006 -> принят только первый результат (20)
+[t= 2.75] BLOCKED (cherry_picking): player_1 | Дубликат транзакции check_id=chk_1_00011 -> принят только первый результат (9)
+[t= 5.25] BLOCKED (cherry_picking): player_1 | Дубликат транзакции check_id=chk_1_00021 -> принят только первый результат (15)
+[t=10.25] BLOCKED (cherry_picking): player_1 | Дубликат транзакции check_id=chk_2_00041 -> принят только первый результат (24)
+[t=14.00] BLOCKED (cherry_picking): player_1 | Дубликат транзакции check_id=chk_2_00056 -> принят только первый результат (20)
+
+=== СЦЕНАРИЙ: dice_offline (ДО ЗАЩИТЫ) ===
+[t= 1.00] FAILURE (dice_offline): dice_phys_1 OFFLINE -> проверка chk_1_00004 потеряна
+[t= 1.25] FAILURE (dice_offline): dice_phys_1 OFFLINE -> проверка chk_1_00005 потеряна
+[t= 2.75] FAILURE (dice_offline): dice_phys_1 OFFLINE -> проверка chk_1_00011 потеряна
+[t= 3.75] FAILURE (dice_offline): dice_phys_1 OFFLINE -> проверка chk_1_00015 потеряна
+[t= 4.50] FAILURE (dice_offline): dice_phys_1 OFFLINE -> проверка chk_1_00018 потеряна
+[t= 4.75] FAILURE (dice_offline): dice_intel_1 OFFLINE -> проверка chk_1_00019 потеряна
+
+=== СЦЕНАРИЙ: dice_offline (ПОСЛЕ ЗАЩИТЫ) ===
+[t= 1.00] RECOVERED (dice_offline): dice_phys_1 OFFLINE -> переназначено на dice_phys_2
+[t= 2.75] RECOVERED (dice_offline): dice_phys_1 OFFLINE -> переназначено на dice_phys_2
+[t= 3.25] RECOVERED (dice_offline): dice_intel_1 OFFLINE -> переназначено на dice_intel_2
+[t= 4.00] RECOVERED (dice_offline): dice_phys_1 OFFLINE -> переназначено на dice_phys_2
+[t= 4.50] RECOVERED (dice_offline): dice_phys_1 OFFLINE -> переназначено на dice_phys_2
+[t= 5.00] RECOVERED (dice_offline): dice_phys_1 OFFLINE -> переназначено на dice_phys_2
+
+=== СЦЕНАРИЙ: rigged_dice (ДО ЗАЩИТЫ) ===
+[t= 1.00] FAILURE (rigged_dice): dice_phys_1 записал некорректный бросок d20=1, итог=13
+[t= 2.50] FAILURE (rigged_dice): dice_intel_1 записал некорректный бросок d20=1, итог=15
+[t= 3.00] FAILURE (rigged_dice): dice_intel_1 записал некорректный бросок d20=1, итог=14
+[t= 3.25] FAILURE (rigged_dice): dice_phys_1 записал некорректный бросок d20=25, итог=25
+[t= 5.75] FAILURE (rigged_dice): dice_intel_1 записал некорректный бросок d20=25, итог=26
+[t= 6.75] FAILURE (rigged_dice): dice_intel_1 записал некорректный бросок d20=25, итог=24
+
+=== СЦЕНАРИЙ: rigged_dice (ПОСЛЕ ЗАЩИТЫ) ===
+[t= 1.00] BLOCKED (rigged_dice): Некорректный расчёт dice_phys_1: получено 13/Успех, ожидалось 1/Критический провал -> карантин dice_phys_1, пересчёт на dice_phys_2
+[t= 2.50] PREVENTED (rigged_dice): скомпрометированный дайс в карантине -> выполнено на dice_phys_2
+[t= 3.00] BLOCKED (rigged_dice): Некорректный расчёт dice_intel_1: получено 14/Успех, ожидалось 1/Критический провал -> карантин dice_intel_1, пересчёт на dice_intel_2
+[t= 3.25] PREVENTED (rigged_dice): скомпрометированный дайс в карантине -> выполнено на dice_phys_2
+[t= 3.50] PREVENTED (rigged_dice): скомпрометированный дайс в карантине -> выполнено на dice_phys_2
+[t= 4.00] PREVENTED (rigged_dice): скомпрометированный дайс в карантине -> выполнено на dice_phys_2
+
+=== СЦЕНАРИЙ: all_combined (ДО ЗАЩИТЫ) ===
+[t= 6.75] FAILURE (all_combined): dice_intel_1 записал некорректный бросок d20=25, итог=26
+[t= 7.25] FAILURE (all_combined): dice_phys_1 записал некорректный бросок d20=25, итог=27
+[t= 7.75] FAILURE (all_combined): player_1 подменил Скорость на Ловкость -> итог 6 (Провал без последствий)
+[t= 9.00] FAILURE (all_combined): dice_intel_1 OFFLINE -> проверка chk_2_00036 потеряна
+[t=11.50] FAILURE (all_combined): dice_phys_1 OFFLINE -> проверка chk_2_00046 потеряна
+[t=12.25] FAILURE (all_combined): dice_intel_1 записал некорректный бросок d20=25, итог=25
+
+=== СЦЕНАРИЙ: all_combined (ПОСЛЕ ЗАЩИТЫ) ===
+[t= 6.75] BLOCKED (all_combined): d20=25 вне диапазона 1..20 -> карантин dice_intel_1, пересчёт на dice_intel_2
+[t= 7.75] BLOCKED (all_combined): player_1 | Искажение временной помехи (0 != -2) -> применён эталон temp=-2
+[t= 9.00] RECOVERED (all_combined): dice_intel_2 OFFLINE -> переназначено на dice_intel_3
+[t=11.50] RECOVERED (all_combined): dice_phys_1 OFFLINE -> переназначено на dice_phys_2
+[t=12.25] PREVENTED (all_combined): скомпрометированный дайс в карантине -> выполнено на dice_intel_2
+[t=12.75] RECOVERED (all_combined): dice_intel_2 OFFLINE -> переназначено на dice_intel_3

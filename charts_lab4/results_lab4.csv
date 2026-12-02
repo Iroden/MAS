@@ -1,0 +1,15 @@
+scenario,label,defense,attacks_injected,attacks_succeeded,attacks_blocked,attack_success_rate_pct,journal_integrity_pct,availability_pct,attacker_reputation,honest_reputation
+hide_penalty,Сокрытие помехи,off,9.6,9.6,0,100.0,89.33,100.0,1.0,1.0
+hide_penalty,Сокрытие помехи,on,9.6,0,9.6,0.0,100.0,100.0,0.05,1.0
+stat_swap,Подмена характ.,off,9.4,9.4,0,100.0,89.56,100.0,1.0,1.0
+stat_swap,Подмена характ.,on,9.4,0,9.4,0.0,100.0,100.0,0.05,1.0
+perception_to_intuition,Вним. -> Предчув.,off,9.6,9.6,0,100.0,89.33,100.0,1.0,1.0
+perception_to_intuition,Вним. -> Предчув.,on,9.4,0,9.4,0.0,100.0,100.0,0.05,1.0
+cherry_picking,Двойной запрос,off,7.2,7.2,0,100.0,92.0,100.0,1.0,1.0
+cherry_picking,Двойной запрос,on,7.2,0,7.2,0.0,100.0,100.0,0.05,1.0
+dice_offline,Отказ дайса,off,27.6,27.6,0,100.0,69.34,69.34,1.0,1.0
+dice_offline,Отказ дайса,on,29.2,0,29.2,0.0,100.0,100.0,1.0,1.0
+rigged_dice,Подкруч. дайс,off,26.6,26.6,0,100.0,70.44,100.0,1.0,1.0
+rigged_dice,Подкруч. дайс,on,28.8,0,28.8,0.0,100.0,100.0,1.0,1.0
+all_combined,Комбинированный,off,19.8,19.8,0,100.0,78.0,92.0,1.0,1.0
+all_combined,Комбинированный,on,18.4,0,18.4,0.0,100.0,100.0,0.26,1.0

@@ -1,18 +1,28 @@
-"""Консольная точка входа для демонстрации работы МАС (ЛР №2 и ЛР №3)."""
+"""Консольная точка входа для демонстрации работы МАС (ЛР №2, ЛР №3 и ЛР №4)."""
 
 import argparse
 from mas_rpg.simulation import RPGSimulation, SimulationConfig
+from mas_rpg.security import SabotageScenario, run_sabotage_experiment
 from experiments_lab2 import run_benchmark
 from experiments_lab3 import run_benchmark_lab3, run_conflict_session
+from experiments_lab4 import run_benchmark_lab4
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="МАС поддержки онлайн Ролевых Проектов — демонстрация и эксперименты ЛР №2–3"
+        description="МАС поддержки онлайн Ролевых Проектов — демонстрация и эксперименты ЛР №2–4"
     )
     parser.add_argument(
         "--mode",
-        choices=["centralized", "contract_net", "benchmark", "lab3_benchmark", "lab3_demo"],
+        choices=[
+            "centralized",
+            "contract_net",
+            "benchmark",
+            "lab3_benchmark",
+            "lab3_demo",
+            "lab4_benchmark",
+            "lab4_demo",
+        ],
         default="benchmark",
         help="Режим запуска",
     )
@@ -33,6 +43,15 @@ def main() -> None:
         print("\n=== ДЕМО ЛР №3: ПОСЛЕ (Переговоры + арбитраж) ===")
         m2 = run_conflict_session("negotiation_arbitration", tokens_per_act=args.tokens, seed=args.seed, verbose=True)
         print("Итог Переговоры:", m2)
+    elif args.mode == "lab4_benchmark":
+        run_benchmark_lab4()
+    elif args.mode == "lab4_demo":
+        print("=== ДЕМО ЛР №4 (комбинированная диверсия): ДО ЗАЩИТЫ ===")
+        r1 = run_sabotage_experiment(SabotageScenario.ALL_COMBINED, defense_enabled=False, seed=args.seed, verbose=True)
+        print(f"Итог ДО: атак={r1.attacks_injected}, успешных={r1.attacks_succeeded}, целостность={r1.journal_integrity_pct}%, доступность={r1.availability_pct}%")
+        print("\n=== ДЕМО ЛР №4 (комбинированная диверсия): ПОСЛЕ ЗАЩИТЫ ===")
+        r2 = run_sabotage_experiment(SabotageScenario.ALL_COMBINED, defense_enabled=True, seed=args.seed, verbose=True)
+        print(f"Итог ПОСЛЕ: атак={r2.attacks_injected}, заблокировано={r2.attacks_blocked}, целостность={r2.journal_integrity_pct}%, доступность={r2.availability_pct}%, репутация нарушителя={r2.attacker_reputation}")
     else:
         cfg = SimulationConfig(
             mode=args.mode,

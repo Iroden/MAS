@@ -1,0 +1,11 @@
+num_players,mode,total_checks,avg_response_time,p95_response_time,makespan,total_messages,coordination_messages,coord_msgs_per_check,coord_overhead_pct,load_imbalance_ratio
+3,centralized,54.4,1.345,2.439,14.17,229.2,108.8,2.0,47.5,1.411
+3,contract_net,54.4,0.839,1.427,11.83,501.2,380.8,7.0,76.0,1.704
+5,centralized,91.4,2.312,4.016,20.11,388.6,182.8,2.0,47.1,1.389
+5,contract_net,91.4,1.27,2.184,14.2,845.6,639.8,7.0,75.7,1.324
+10,centralized,182.4,4.451,7.928,33.91,772.2,364.8,2.0,47.2,1.339
+10,contract_net,182.4,2.683,5.068,24.38,1684.2,1276.8,7.0,75.8,1.192
+15,centralized,274.2,6.794,12.721,48.04,1163.4,548.4,2.0,47.1,1.297
+15,contract_net,274.2,4.216,8.208,34.49,2534.4,1919.4,7.0,75.7,1.144
+20,centralized,365,9.133,16.911,62.55,1545.6,730,2.0,47.2,1.32
+20,contract_net,365,5.757,11.369,45.12,3370.6,2555,7.0,75.8,1.148
